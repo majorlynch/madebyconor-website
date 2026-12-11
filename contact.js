@@ -21,7 +21,7 @@ async function sendMessage() {
         const result = await response.json();
         console.log('worked');
     } catch (error) {
-        console.error("Error:", error);
+        console.error("Error :", error);
     }
 }
 
